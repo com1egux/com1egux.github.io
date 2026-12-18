@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美欧特一美_美欧特一美品牌介绍_美欧特一美产品与资讯</title>
+<meta name="description" content="美欧特一美品牌官方网站，介绍美欧特一美的品牌理念、核心产品、使用方式与最新资讯，为用户提供清晰、可信的美欧特一美信息参考。">
+<meta name="keywords" content="美欧特一美,美欧特一美品牌,美欧特一美产品,美欧特一美资讯">
+<link rel="canonical" href="https://www.meiouteyimei.example/">
+<style>
+:root{
+  --primary:#1d4e6b;
+  --primary-2:#2f7f9f;
+  --primary-3:#7fc4d8;
+  --accent:#e2703a;
+  --ink:#1b2730;
+  --muted:#5b6b76;
+  --line:#dbe4e9;
+  --bg:#f4f8fa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(20,60,80,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--primary-3);outline-offset:2px;border-radius:6px}
+
+.container{width:min(1180px,92vw);margin:0 auto}
+header.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,248,250,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.25rem;font-weight:800;color:var(--primary);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;padding:.5rem .8rem;font-size:.95rem;color:var(--primary);cursor:pointer}
+nav ul{display:flex;gap:.25rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:block;padding:.45rem .78rem;border-radius:999px;font-size:.95rem;color:var(--ink);transition:background .2s,color .2s}
+nav a:hover,nav a:focus{background:var(--primary-3);color:#0c2a38;text-decoration:none}
+nav a.active{background:var(--primary);color:#fff}
+
+.hero{
+  background:
+    radial-gradient(1200px 500px at 80% -10%,rgba(127,196,216,.55),transparent 60%),
+    linear-gradient(135deg,#12415b 0%,#1d4e6b 45%,#2f7f9f 100%);
+  color:#eaf6fb;
+  padding:clamp(2.6rem,6vw,5rem) 0 clamp(3rem,6vw,4.6rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{font-size:clamp(1.8rem,3.6vw,2.9rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.5px}
+.hero p{color:#d5edf6;max-width:38em}
+.hero .eyebrow{display:inline-block;font-size:.82rem;letter-spacing:2px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:.2rem .7rem;border-radius:999px;margin-bottom:1rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.4rem;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover,.btn-primary:focus{background:#c85c2a;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 22px rgba(226,112,58,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.45)}
+.btn-ghost:hover,.btn-ghost:focus{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:18px;padding:1.2rem;box-shadow:0 18px 40px rgba(0,0,0,.18)}
+.hero-card img{border-radius:12px}
+.hero-card figcaption{font-size:.86rem;color:#cfe8f2;margin-top:.6rem}
+
+section{padding:clamp(2.4rem,5vw,4rem) 0}
+.section-title{margin:0 0 .4rem;font-size:clamp(1.35rem,2.2vw,1.9rem);color:var(--primary)}
+.section-sub{margin:0 0 2rem;color:var(--muted);max-width:46em}
+h3{font-size:clamp(1.05rem,1.5vw,1.25rem);margin:0 0 .5rem;color:var(--ink)}
+
+.cards-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.cards-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover,.card:focus-within{transform:translateY(-4px);box-shadow:0 16px 34px rgba(20,60,80,.16);border-color:var(--primary-3)}
+.card p{color:var(--muted);margin:.4rem 0 0}
+.badge{display:inline-block;font-size:.76rem;font-weight:700;color:#0c2a38;background:var(--primary-3);padding:.16rem .6rem;border-radius:999px;margin-bottom:.5rem}
+
+.values{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.value-item{background:var(--white);border-radius:var(--radius);padding:1.2rem;border:1px solid var(--line);text-align:center}
+.value-item strong{display:block;font-size:1.7rem;color:var(--primary);line-height:1.2}
+.value-item span{font-size:.9rem;color:var(--muted)}
+
+.product-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.product{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s;
+}
+.product:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(20,60,80,.16)}
+.product img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.product-body{padding:1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.product-body p{color:var(--muted);margin:0;font-size:.95rem}
+.tag{font-size:.75rem;color:var(--primary);background:#e6f2f7;border-radius:6px;padding:.16rem .5rem;align-self:flex-start}
+.product-actions{display:flex;gap:.5rem;margin-top:auto;padding-top:.5rem}
+.mini-btn{font-size:.85rem;border:1px solid var(--line);background:#fff;border-radius:999px;padding:.34rem .8rem;cursor:pointer;color:var(--muted);transition:all .18s}
+.mini-btn:hover{border-color:var(--primary-3);color:var(--primary)}
+.mini-btn.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.mini-btn.liked{background:var(--primary);border-color:var(--primary);color:#fff}
+
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type=search]{
+  flex:1 1 220px;min-width:160px;padding:.6rem .9rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;font-size:.95rem;color:var(--ink);
+}
+.filter-bar input[type=search]:focus{border-color:var(--primary-2);outline:none;box-shadow:0 0 0 3px rgba(127,196,216,.45)}
+.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.42rem .9rem;font-size:.88rem;cursor:pointer;color:var(--muted);transition:all .18s}
+.chip:hover{border-color:var(--primary-3);color:var(--primary)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.no-result{display:none;padding:1.2rem;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+.no-result.show{display:block}
+
+.news-list{display:grid;gap:1rem}
+.news-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem 1.3rem;display:grid;grid-template-columns:auto 1fr auto;gap:1rem;align-items:start;transition:box-shadow .2s,border-color .2s}
+.news-item:hover{box-shadow:0 14px 30px rgba(20,60,80,.14);border-color:var(--primary-3)}
+.date-box{background:#e6f2f7;color:var(--primary);border-radius:12px;padding:.5rem .7rem;text-align:center;min-width:64px}
+.date-box strong{display:block;font-size:1.25rem;line-height:1.1}
+.date-box span{font-size:.75rem}
+.news-item h3{margin-bottom:.25rem}
+.news-item p{margin:0;color:var(--muted);font-size:.95rem}
+.news-actions{display:flex;flex-direction:column;gap:.4rem}
+
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.about-text p{color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat strong{display:block;color:var(--primary);font-size:1.5rem}
+.stat span{font-size:.85rem;color:var(--muted)}
+
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.faq-q{width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center}
+.faq-q::after{content:"＋";color:var(--primary-2);font-weight:700}
+.faq-item.open .faq-q::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem;color:var(--muted);font-size:.95rem}
+.faq-item.open .faq-a{max-height:420px;padding-bottom:1rem}
+
+.cta-band{background:linear-gradient(120deg,#1d4e6b,#2f7f9f);color:#eaf6fb;border-radius:22px;padding:clamp(1.8rem,4vw,3rem);display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;margin:clamp(2rem,4vw,3rem) 0}
+.cta-band h2{margin:0 0 .4rem;font-size:clamp(1.25rem,2vw,1.7rem)}
+.cta-band p{margin:0;color:#d5edf6}
+
+footer.site-footer{background:#12303f;color:#c9dfe8;padding:2.6rem 0 1.6rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h4{color:#fff;margin:0 0 .7rem;font-size:1rem}
+footer ul{list-style:none;margin:0;padding:0}
+footer li{margin-bottom:.4rem}
+footer a{color:#c9dfe8}
+footer a:hover{color:var(--primary-3)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.6rem;padding-top:1rem;font-size:.85rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#9dbcc9}
+
+#toTop{position:fixed;right:1.2rem;bottom:1.2rem;z-index:60;background:var(--primary);color:#fff;border:none;border-radius:50%;width:46px;height:46px;font-size:1.1rem;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+#toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:#12303f;color:#fff;padding:.6rem 1.1rem;border-radius:999px;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .cards-3,.product-grid{grid-template-columns:repeat(2,1fr)}
+  .values{grid-template-columns:repeat(2,1fr)}
+  .about-grid{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  nav{width:100%;display:none;border-top:1px solid var(--line);margin-top:.6rem;padding-top:.6rem}
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:.2rem}
+  nav a{padding:.6rem .9rem;border-radius:10px}
+  .cards-3,.cards-2,.product-grid,.values{grid-template-columns:1fr}
+  .news-item{grid-template-columns:auto 1fr}
+  .news-actions{flex-direction:row;grid-column:1/-1}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"美欧特一美",
+  "url":"https://www.meiouteyimei.example/",
+  "description":"美欧特一美品牌官方网站，介绍美欧特一美的品牌理念、核心产品、使用方式与最新资讯。",
+  "slogan":"美欧特一美——让选择更清晰",
+  "sameAs":["https://www.meiouteyimei.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"美欧特一美",
+  "url":"https://www.meiouteyimei.example/",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.meiouteyimei.example/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <div class="nav-wrap">
+      <a class="logo" href="#top" aria-label="美欧特一美 首页">美欧特<span>一美</span></a>
+      <button class="nav-toggle" id="navToggle" aria-controls="primaryNav" aria-expanded="false">菜单</button>
+      <nav id="primaryNav" aria-label="主导航">
+        <ul>
+          <li><a href="#brand" class="active">品牌理念</a></li>
+          <li><a href="#products">核心产品</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#contact">联系我们</a></li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">MEIOUTE YIMEI · 品牌官网</span>
+        <h1 id="heroTitle">美欧特一美：以清晰标准，重塑品质生活的日常选择</h1>
+        <p>美欧特一美是一个专注于品质生活方式的品牌。我们相信，好的产品不必繁复，而应当有稳定、可信、可被理解的标准。围绕美欧特一美的品牌理念，我们持续打磨产品、服务与内容，让每一次选择都更从容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览美欧特一美产品</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=900&q=80" alt="美欧特一美主张的简洁生活方式与日常用品展示" width="900" height="600" loading="eager">
+        <figcaption>美欧特一美 · 简洁、耐用、可每日使用的品质之选</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="brand" aria-labelledby="brandTitle">
+    <div class="container">
+      <h2 class="section-title" id="brandTitle">品牌理念：美欧特一美的三条底线</h2>
+      <p class="section-sub">美欧特一美在品牌建立之初就明确了三个优先级：真实、耐用、克制。它们构成了我们判断产品、服务与内容的标准，也决定了每一次对外呈现的方式。</p>
+      <div class="cards-3">
+        <article class="card">
+          <span class="badge">真实</span>
+          <h3>信息透明，不做过度承诺</h3>
+          <p>美欧特一美在介绍产品时坚持说明适用范围与使用边界。我们更愿意用朴素的语言讲清特性，让用户基于真实信息做出判断，而不是被夸张表述推动。</p>
+        </article>
+        <article class="card">
+          <span class="badge">耐用</span>
+          <h3>把时间当作检验标准</h3>
+          <p>从结构设计到材料选择，美欧特一美更看重长期使用后的状态。我们希望产品在半年、一年之后依然可靠，而不是在开箱那一刻达到峰值。</p>
+        </article>
+        <article class="card">
+          <span class="badge">克制</span>
+          <h3>减少不必要的复杂</h3>
+          <p>美欧特一美在产品与内容上做减法：去掉冗余装饰，减少复杂选项，让核心体验更集中。克制不是简单，而是把注意力放到更重要的地方。</p>
+        </article>
+      </div>
+      <div class="values" style="margin-top:1.4rem">
+        <div class="value-item"><strong>12+</strong><span>年品牌积累</span></div>
+        <div class="value-item"><strong>86</strong><span>座城市服务覆盖</span></div>
+        <div class="value-item"><strong>4.8</strong><span>用户综合满意度</span></div>
+        <div class="value-item"><strong>30天</strong><span>无理由退换支持</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products" aria-labelledby="prodTitle">
+    <div class="container">
+      <h2 class="section-title" id="prodTitle">美欧特一美核心产品</h2>
+      <p class="section-sub">以下为美欧特一美当前主推的三类产品方向，分别面向通勤、居家与出行场景。可通过筛选与搜索快速定位你关心的美欧特一美产品系列。</p>
+
+      <div class="filter-bar">
+        <input type="search" id="productSearch" placeholder="搜索美欧特一美产品，如：通勤、居家、出行" aria-label="搜索美欧特一美产品">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="commute">通勤</button>
+        <button class="chip" data-filter="home">居家</button>
+        <button class="chip" data-filter="travel">出行</button>
+      </div>
+
+      <div class="product-grid" id="productGrid">
+        <article class="product" data-cat="commute" data-name="美欧特一美通勤系列">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=80" alt="美欧特一美通勤系列双肩包，适合日常通勤使用" width="800" height="500" loading="lazy">
+          <div class="product-body">
+            <span class="tag">通勤</span>
+            <h3>美欧特一美通勤系列</h3>
+            <p>以轻量与分区收纳为核心，适配日常通勤节奏。美欧特一美在结构上减少多余夹层，让取放更直接。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="128">赞 <span>128</span></button>
+              <button class="mini-btn collect-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="home" data-name="美欧特一美居家系列">
+          <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?auto=format&fit=crop&w=800&q=80" alt="美欧特一美居家系列桌面收纳器物，摆放于木桌之上" width="800" height="500" loading="lazy">
+          <div class="product-body">
+            <span class="tag">居家</span>
+            <h3>美欧特一美居家系列</h3>
+            <p>面向家庭杂物收纳与桌面整理，强调尺寸适配与耐用材质。美欧特一美希望物品归位成为自然习惯。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="96">赞 <span>96</span></button>
+              <button class="mini-btn collect-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="travel" data-name="美欧特一美出行系列">
+          <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=800&q=75&sat=-20" alt="美欧特一美出行系列收纳包，适合短途差旅携带" width="800" height="500" loading="lazy">
+          <div class="product-body">
+            <span class="tag">出行</span>
+            <h3>美欧特一美出行系列</h3>
+            <p>针对短途差旅与周末出行设计，容量与体积取得平衡。美欧特一美在细节处加固，减少反复使用后的磨损。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="142">赞 <span>142</span></button>
+              <button class="mini-btn collect-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="home" data-name="美欧特一美桌面照明">
+          <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=800&q=80" alt="美欧特一美桌面照明产品，柔和灯光照亮工作区域" width="800" height="500" loading="lazy">
+          <div class="product-body">
+            <span class="tag">居家</span>
+            <h3>美欧特一美桌面照明</h3>
+            <p>提供均匀且不刺眼的照明体验，适合长时间阅读与办公。美欧特一美对光线色温做了多档调节。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="74">赞 <span>74</span></button>
+              <button class="mini-btn collect-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="commute" data-name="美欧特一美随身杯具">
+          <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=800&q=80" alt="美欧特一美随身杯具，放置于办公桌旁" width="800" height="500" loading="lazy">
+          <div class="product-body">
+            <span class="tag">通勤</span>
+            <h3>美欧特一美随身杯具</h3>
+            <p>兼顾密封性与握持手感，适合通勤途中携带。美欧特一美针对杯盖结构做了反复开合测试。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="110">赞 <span>110</span></button>
+              <button class="mini-btn collect-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product" data-cat="travel" data-name="美欧特一美随身配件">
+          <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=800&q=80" alt="美欧特一美随身配件，与出行装备一同摆放" width="800" height="500" loading="lazy">
+          <div class="product-body">
+            <span class="tag">出行</span>
+            <h3>美欧特一美随身配件</h3>
+            <p>体积小巧、便于组合使用，是出行清单中的补充选项。美欧特一美建议按实际行程灵活搭配。</p>
+            <div class="product-actions">
+              <button class="mini-btn like-btn" type="button" data-likes="63">赞 <span>63</span></button>
+              <button class="mini-btn collect-btn" type="button">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">没有找到匹配的美欧特一美产品，请尝试其他关键词，或切换筛选分类。</p>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="newsTitle" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <h2 class="section-title" id="newsTitle">美欧特一美品牌资讯与动态</h2>
+      <p class="section-sub">这里收录美欧特一美近期的品牌动态、产品说明与使用建议，帮助你更全面地了解美欧特一美正在推进的事情。</p>
+      <div class="news-list">
+        <article class="news-item">
+          <div class="date-box"><strong>03</strong><span>2026/12</span></div>
+          <div>
+            <h3>美欧特一美发布冬季使用指南</h3>
+            <p>针对低温环境下的产品保养与收纳，美欧特一美整理了简明可行的建议，覆盖通勤、居家与出行三类场景，帮助用户在冬季维持稳定使用体验。</p>
+          </div>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" type="button" data-likes="58">赞 <span>58</span></button>
+            <button class="mini-btn collect-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date-box"><strong>18</strong><span>2026/11</span></div>
+          <div>
+            <h3>美欧特一美线下体验点扩展至更多城市</h3>
+            <p>美欧特一美在既有服务网络基础上新增多个线下体验点，用户可以现场了解产品结构与材质细节，并与工作人员交流使用方法。</p>
+          </div>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" type="button" data-likes="45">赞 <span>45</span></button>
+            <button class="mini-btn collect-btn" type="button">收藏</button>
+          </div>
+        </article>
+        <article class="news-item">
+          <div class="date-box"><strong>06</strong><span>2026/11</span></div>
+          <div>
+            <h3>美欧特一美产品说明页完成更新</h3>
+            <p>美欧特一美对产品说明页的表述方式进行了梳理，进一步明确适用场景与注意事项，让用户在购买前能够更快找到关键信息。</p>
+          </div>
+          <div class="news-actions">
+            <button class="mini-btn like-btn" type="button" data-likes="39">赞 <span>39</span></button>
+            <button class="mini-btn collect-btn" type="button">收藏</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <h2 class="section-title" id="storyTitle">美欧特一美品牌故事</h2>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>美欧特一美的起点并不复杂：一群长期在品质生活领域工作的人，发现市场上的选择越来越多，但真正让人安心的产品并不多。于是他们决定做一个更朴素的品牌，把标准讲清楚，把产品做扎实。</p>
+          <p>在美欧特一美的发展过程中，团队把大量时间花在反复测试而非宣传上。每一款进入美欧特一美产品线的物品，都需要经过使用场景验证、耐用性测试与细节检查。我们相信，这些看不见的工作，最终会体现在用户日常使用的感受里。</p>
+          <p>今天的<strong>美欧特一美</strong>，已经从一个产品品牌，逐渐成长为一个围绕生活方式持续输出内容的平台。我们通过产品说明、使用建议与真实案例，帮助用户理解一件物品为什么这样设计，以及怎样使用更合适。</p>
+          <p>未来，美欧特一美会继续坚持真实、耐用、克制三条底线，在更多城市和更多场景中，把这种清晰的选择方式带给更多人。</p>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="美欧特一美团队成员围绕产品设计进行讨论" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>12年</strong><span>专注品质生活方式</span></div>
+        <div class="stat"><strong>3大系列</strong><span>覆盖通勤 居家 出行</span></div>
+        <div class="stat"><strong>30天</strong><span>美欧特一美退换支持</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <h2 class="section-title" id="faqTitle">美欧特一美常见问答</h2>
+      <p class="section-sub">以下问题来自用户对美欧特一美的常见咨询，点击问题即可展开查看回答。</p>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button">美欧特一美的产品主要面向哪些使用场景？</button>
+          <div class="faq-a"><p>美欧特一美当前的产品线主要覆盖通勤、居家与出行三类高频场景。通勤系列强调轻量与收纳效率，居家系列关注空间整理与耐用性，出行系列则在体积与容量之间寻找平衡。你可以根据日常动线选择对应的美欧特一美产品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">如何判断某款美欧特一美产品是否适合自己？</button>
+          <div class="faq-a"><p>建议先明确使用频率和主要场景，再对照美欧特一美产品说明中的尺寸、材质与适用范围。如果仍不确定，可以通过页面底部的联系方式向美欧特一美服务人员咨询，我们会结合你的实际情况给出建议。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">美欧特一美提供哪些售后支持？</button>
+          <div class="faq-a"><p>美欧特一美为符合条件的订单提供30天无理由退换支持，同时针对产品使用中的具体问题提供说明与协助。具体政策以订单页面与客服确认为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">美欧特一美的线下体验点可以做什么？</button>
+          <div class="faq-a"><p>在线下体验点，你可以直接观察美欧特一美产品的结构、材质与做工，体验实际握持与使用感受，并与工作人员交流日常维护方式。体验点也提供近期产品说明资料供查阅。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button">美欧特一美的内容更新频率如何？</button>
+          <div class="faq-a"><p>美欧特一美会在产品更新、季节性使用建议与品牌动态等节点发布内容。你可以在本页“品牌资讯”区域查看最新条目，了解美欧特一美近期关注的主题。</p></div>
+        </div>
+      </div>
+
+      <div class="cta-band" id="contact">
+        <div>
+          <h2>与美欧特一美取得联系</h2>
+          <p>如需产品咨询、合作洽谈或使用建议，欢迎通过以下方式联系美欧特一美服务团队。我们会在工作时间内尽快回复。</p>
+        </div>
+        <div>
+          <button class="btn btn-primary" id="copyLink">复制本页链接</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>美欧特一美</h4>
+        <p style="margin:0;color:#9dbcc9;font-size:.92rem">美欧特一美品牌官方网站，持续输出关于品质生活方式的产品说明、使用建议与品牌动态。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#brand">品牌理念</a></li>
+          <li><a href="#products">核心产品</a></li>
+          <li><a href="#news">品牌资讯</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>服务支持</h4>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#top">回到页面顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 美欧特一美 保留所有权利</span>
+      <span>美欧特一美 · 真实 耐用 克制</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('primaryNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A' && window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var links=nav.querySelectorAll('a');
+  links.forEach(function(a){
+    a.addEventListener('click',function(){
+      links.forEach(function(l){l.classList.remove('active')});
+      a.classList.add('active');
+    });
+  });
+
+  var search=document.getElementById('productSearch');
+  var grid=document.getElementById('productGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.product'));
+  var noResult=document.getElementById('noResult');
+  var chips=document.querySelectorAll('.chip');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var q=search.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var name=card.getAttribute('data-name').toLowerCase();
+      var cat=card.getAttribute('data-cat');
+      var okCat=(currentFilter==='all'||cat===currentFilter);
+      var okQ=(q===''||name.indexOf(q)>-1);
+      var show=okCat&&okQ;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+  }
+  search.addEventListener('input',applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active')});
+      chip.classList.add('active');
+      currentFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show')},1900);
+  }
+
+  grid.addEventListener('click',function(e){
+    var btn=e.target.closest('.mini-btn');
+    if(!btn)return;
+    if(btn.classList.contains('like-btn')){
+      var span=btn.querySelector('span');
+      var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+      var liked=btn.classList.toggle('liked');
+      span.textContent=liked?base+1:base;
+      showToast(liked?'已为这款美欧特一美产品点赞':'已取消点赞');
+    }else if(btn.classList.contains('collect-btn')){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'已收藏':'收藏';
+      showToast(on?'已收藏这款美欧特一美产品':'已取消收藏');
+    }
+  });
+
+  document.querySelectorAll('.news-list').forEach(function(list){
+    list.addEventListener('click',function(e){
+      var btn=e.target.closest('.mini-btn');
+      if(!btn)return;
+      if(btn.classList.contains('like-btn')){
+        var span=btn.querySelector('span');
+        var base=parseInt(btn.getAttribute('data-likes'),10)||0;
+        var liked=btn.classList.toggle('liked');
+        span.textContent=liked?base+1:base;
+        showToast(liked?'已点赞这条美欧特一美资讯':'已取消点赞');
+      }else if(btn.classList.contains('collect-btn')){
+        var on=btn.classList.toggle('on');
+        btn.textContent=on?'已收藏':'收藏';
+        showToast(on?'已收藏这条美欧特一美资讯':'已取消收藏');
+      }
+    });
+  });
+
+  var faqList=document.getElementById('faqList');
+  faqList.addEventListener('click',function(e){
+    var q=e.target.closest('.faq-q');
+    if(!q)return;
+    var item=q.parentElement;
+    var isOpen=item.classList.contains('open');
+    faqList.querySelectorAll('.faq-item').forEach(function(i){i.classList.remove('open')});
+    if(!isOpen)item.classList.add('open');
+  });
+
+  var copyBtn=document.getElementById('copyLink');
+  copyBtn.addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('美欧特一美页面链接已复制');
+      },function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{document.execCommand('copy');showToast('美欧特一美页面链接已复制');}
+      catch(err){showToast('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>500);
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
